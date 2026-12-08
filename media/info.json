@@ -1,0 +1,18 @@
+{
+  "title_en": "Jisr Company",
+  "title_ar": "شركة جسر",
+  "summary_en": "Business services site for a consulting firm: strategy, accounting, company setup and operations, with metrics and case studies.",
+  "summary_ar": "موقع خدمات أعمال لشركة استشارات: استراتيجية ومحاسبة وتأسيس شركات وتشغيل، مع أرقام ودراسات حالة.",
+  "technologies": [
+    "Next.js 16 (App Router)",
+    "React 19",
+    "TypeScript",
+    "Hand-written CSS design system"
+  ],
+  "live_url": "https://jisr-company.surge.sh/en/",
+  "cover": "media/cover.jpg",
+  "date": "2026-12",
+  "description_en": "A firm site built around four service lines: business strategy, accounting and tax, company setup and operations. Each service has its own scope and deliverables, followed by a metrics band, case studies and a contact route. English and Arabic routes with right-to-left support. Service copy and case studies live in one content file. The firm, its numbers and its clients are placeholder content.",
+  "description_ar": "موقع شركة مبني على أربع خدمات: استراتيجية الأعمال، المحاسبة والضرائب، تأسيس الشركات، والتشغيل. كل خدمة ليها نطاق ومخرجات، وبعدها شريط أرقام ودراسات حالة وصفحة تواصل. مسارات إنجليزي وعربي بدعم الاتجاه من اليمين للشمال. نصوص الخدمات ودراسات الحالة في ملف محتوى واحد. الشركة وأرقامها وعملاؤها محتوى مؤقت.",
+  "repository": "https://github.com/ahmed-hussien-samples/jisr-company-sample"
+}
